@@ -3,7 +3,9 @@
 ### Important points
 
 * There is a absolute trust between two entities. Credentials are passed to the client and authorization server.
-* No refresh token is issued.
+* No custom scopes and refresh token is issued.
+* Experience Cloud sites don’t support the OAuth 2.0 username-password flow
+* No mechanism to track users who have authorised / not authorised
 * Token endpoint - /services/oauth2/token
 * HTTP Method - POST
 * username - Username
